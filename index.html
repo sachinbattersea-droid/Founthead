@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FountHead | Infusing Learning with Meaning</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo">
+        <img src="images/logo_icon.png" alt="FountHead" class="logo-icon" width="38" height="38">
+        <span class="logo-text">Fount<strong>Head</strong></span>
+      </a>
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#solutions">Solutions</a></li>
+        <li><a href="#approach">Our Approach</a></li>
+        <li><a href="#case-studies">Case Studies</a></li>
+        <li><a href="#why-us">Why FountHead</a></li>
+      </ul>
+      <a href="#contact" class="navbar__cta">Book a Discovery Call</a>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SLIDER ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__slider">
+      <!-- Slide 1 -->
+      <div class="hero__slide active" data-slide="0">
+        <div class="hero__bg">
+          <div class="hero__overlay"></div>
+          <div class="hero__pattern"></div>
+        </div>
+        <div class="container">
+          <div class="hero__grid">
+            <div class="hero__content">
+              <span class="hero__badge">Transforming How Organizations Learn</span>
+              <h1 class="hero__title">To beat competition,<br><span class="text-gold">train better.</span> Period.</h1>
+              <p class="hero__subtitle">Better training isn't about adding more sessions or piling on technology. It's about a learning design built around the simple truth of how people learn.</p>
+              <div class="hero__actions">
+                <a href="#solutions" class="btn btn--primary">See Our Work <i class="fas fa-arrow-right"></i></a>
+                <a href="#about" class="btn btn--outline">Learn More</a>
+              </div>
+            </div>
+            <div class="hero__visual">
+              <div class="hero__visual-grid">
+                <div class="hero__float-card hero__float-card--1">
+                  <i class="fas fa-graduation-cap"></i>
+                  <span>Leadership Training</span>
+                </div>
+                <div class="hero__float-card hero__float-card--2">
+                  <i class="fas fa-film"></i>
+                  <span>Film-Based Learning</span>
+                </div>
+                <div class="hero__float-card hero__float-card--3">
+                  <i class="fas fa-users"></i>
+                  <span>Team Building</span>
+                </div>
+                <div class="hero__float-card hero__float-card--4">
+                  <i class="fas fa-chart-line"></i>
+                  <span>Measurable Impact</span>
+                </div>
+                <div class="hero__central-icon">
+                  <img src="images/logo_icon_lg.png" alt="FountHead" width="72" height="72">
+                </div>
+                <div class="hero__orbit hero__orbit--1"></div>
+                <div class="hero__orbit hero__orbit--2"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="hero__slide" data-slide="1">
+        <div class="hero__bg hero__bg--2">
+          <div class="hero__overlay"></div>
+          <div class="hero__pattern"></div>
+        </div>
+        <div class="container">
+          <div class="hero__grid">
+            <div class="hero__content">
+              <span class="hero__badge">Large Impact Frontline Training</span>
+              <h1 class="hero__title">Frontline training &mdash;<br><span class="text-gold">the real battle</span> is won in the field.</h1>
+              <p class="hero__subtitle">Frontlines don't just execute strategy &mdash; they embody it. Build purpose, reduce attrition, and elevate your field force.</p>
+              <div class="hero__actions">
+                <a href="#solutions" class="btn btn--primary">Explore LIFT <i class="fas fa-arrow-right"></i></a>
+                <a href="#approach" class="btn btn--outline">Our Approach</a>
+              </div>
+            </div>
+            <div class="hero__visual">
+              <div class="hero__visual-grid">
+                <div class="hero__float-card hero__float-card--1">
+                  <i class="fas fa-store"></i>
+                  <span>Retail Training</span>
+                </div>
+                <div class="hero__float-card hero__float-card--2">
+                  <i class="fas fa-headset"></i>
+                  <span>Service Excellence</span>
+                </div>
+                <div class="hero__float-card hero__float-card--3">
+                  <i class="fas fa-bullseye"></i>
+                  <span>Sales Mastery</span>
+                </div>
+                <div class="hero__float-card hero__float-card--4">
+                  <i class="fas fa-cogs"></i>
+                  <span>Process Training</span>
+                </div>
+                <div class="hero__central-icon">
+                  <img src="images/logo_icon_lg.png" alt="FountHead" width="72" height="72">
+                </div>
+                <div class="hero__orbit hero__orbit--1"></div>
+                <div class="hero__orbit hero__orbit--2"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="hero__slide" data-slide="2">
+        <div class="hero__bg hero__bg--3">
+          <div class="hero__overlay"></div>
+          <div class="hero__pattern"></div>
+        </div>
+        <div class="container">
+          <div class="hero__grid">
+            <div class="hero__content">
+              <span class="hero__badge">Leadership Labs</span>
+              <h1 class="hero__title">Where your next<br><span class="text-gold">victory is forged.</span></h1>
+              <p class="hero__subtitle">Give your leadership the space to regroup, reconnect, and redefine the path ahead. Where ideas are tested and transformation begins.</p>
+              <div class="hero__actions">
+                <a href="#solutions" class="btn btn--primary">Explore Leadership Labs <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="btn btn--outline">Get in Touch</a>
+              </div>
+            </div>
+            <div class="hero__visual">
+              <div class="hero__visual-grid">
+                <div class="hero__float-card hero__float-card--1">
+                  <i class="fas fa-lightbulb"></i>
+                  <span>Strategic Thinking</span>
+                </div>
+                <div class="hero__float-card hero__float-card--2">
+                  <i class="fas fa-compass"></i>
+                  <span>Vision Alignment</span>
+                </div>
+                <div class="hero__float-card hero__float-card--3">
+                  <i class="fas fa-handshake"></i>
+                  <span>Team Synergy</span>
+                </div>
+                <div class="hero__float-card hero__float-card--4">
+                  <i class="fas fa-trophy"></i>
+                  <span>Peak Performance</span>
+                </div>
+                <div class="hero__central-icon">
+                  <img src="images/logo_icon_lg.png" alt="FountHead" width="72" height="72">
+                </div>
+                <div class="hero__orbit hero__orbit--1"></div>
+                <div class="hero__orbit hero__orbit--2"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Slider Controls -->
+    <div class="hero__controls">
+      <div class="hero__dots">
+        <button class="hero__dot active" data-slide="0"></button>
+        <button class="hero__dot" data-slide="1"></button>
+        <button class="hero__dot" data-slide="2"></button>
+      </div>
+      <div class="hero__nav">
+        <button class="hero__arrow hero__arrow--prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <button class="hero__arrow hero__arrow--next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll to explore</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== STATS BAR ========== -->
+  <section class="stats">
+    <div class="container stats__inner">
+      <div class="stat" data-animate>
+        <span class="stat__number" data-count="20">0</span><span class="stat__plus">+</span>
+        <span class="stat__label">Years of Experience</span>
+      </div>
+      <div class="stats__divider"></div>
+      <div class="stat" data-animate>
+        <span class="stat__number" data-count="15">0</span><span class="stat__plus">K+</span>
+        <span class="stat__label">Leaders Trained</span>
+      </div>
+      <div class="stats__divider"></div>
+      <div class="stat" data-animate>
+        <span class="stat__number" data-count="20">0</span><span class="stat__plus">+</span>
+        <span class="stat__label">Industries Served</span>
+      </div>
+      <div class="stats__divider"></div>
+      <div class="stat" data-animate>
+        <span class="stat__number" data-count="100">0</span><span class="stat__plus">+</span>
+        <span class="stat__label">Marquee Clients</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT / WHO WE ARE ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__content" data-animate>
+          <span class="section__tag">Who We Are</span>
+          <h2 class="section__title">Building human capability<br>to drive <span class="text-gold">business growth.</span></h2>
+          <p class="about__text">Business realities today evolve faster than conventional training can keep pace with. FountHead delivers responsive learning designs and programs that prepare your people to stay ahead of the curve.</p>
+          <p class="about__text">We see ourselves as your partners in growth &mdash; creating customized, human-first learning journeys that connect knowledge to meaningful action.</p>
+          <a href="#solutions" class="btn btn--text">Explore what we do <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="about__visual" data-animate>
+          <div class="about__image-wrapper">
+            <div class="about__accent"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHO WE WORK WITH ========== -->
+  <section class="audience section section--dark">
+    <div class="container">
+      <div class="section__header section__header--center" data-animate>
+        <span class="section__tag section__tag--light">Who We Work With</span>
+        <h2 class="section__title section__title--light">Empowering people who drive <span class="text-gold">change.</span></h2>
+      </div>
+      <div class="audience__grid" data-animate>
+        <div class="audience__card">
+          <div class="audience__icon"><i class="fas fa-rocket"></i></div>
+          <h3>Change Starters</h3>
+          <p>Those who realize realities, trigger change, and set the direction for what comes next.</p>
+        </div>
+        <div class="audience__card">
+          <div class="audience__icon"><i class="fas fa-compass"></i></div>
+          <h3>Change Shapers</h3>
+          <p>Those who chart out the course of change &mdash; turning vision into strategy and action plans.</p>
+        </div>
+        <div class="audience__card">
+          <div class="audience__icon"><i class="fas fa-flag-checkered"></i></div>
+          <h3>Change Achievers</h3>
+          <p>Those who bring about the change on the ground &mdash; the frontline that makes it happen.</p>
+        </div>
+        <div class="audience__card">
+          <div class="audience__icon"><i class="fas fa-building"></i></div>
+          <h3>Organizations at Every Scale</h3>
+          <p>From startups to global enterprises &mdash; we tailor learning solutions to fit your scale and ambition.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== OUR SOLUTIONS ========== -->
+  <section class="solutions section" id="solutions">
+    <div class="container">
+      <div class="section__header" data-animate>
+        <span class="section__tag">Our Solutions</span>
+        <h2 class="section__title">Tailored learning solutions for<br><span class="text-gold">measurable impact.</span></h2>
+      </div>
+      <div class="solutions__grid" data-animate>
+        <div class="solution-card">
+          <div class="solution-card__icon">
+            <i class="fas fa-flask"></i>
+          </div>
+          <h3 class="solution-card__title">Leadership Labs</h3>
+          <p class="solution-card__desc">Immersive workshops where leaders regroup, reconnect, and redefine the path ahead through structured dialogue.</p>
+          <a href="#" class="solution-card__link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="solution-card solution-card--featured">
+          <div class="solution-card__icon">
+            <i class="fas fa-film"></i>
+          </div>
+          <h3 class="solution-card__title">Large Impact Frontline Training (LIFT)</h3>
+          <p class="solution-card__desc">Film-based, customized training for organizations with large frontline workforces. Scalable and built for real impact.</p>
+          <a href="#" class="solution-card__link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="solution-card">
+          <div class="solution-card__icon">
+            <i class="fas fa-play-circle"></i>
+          </div>
+          <h3 class="solution-card__title">Online Video Platform (OVP)</h3>
+          <p class="solution-card__desc">A superior digital learning experience with engaging video content, smart tracking, and seamless learner engagement.</p>
+          <a href="#" class="solution-card__link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="solution-card">
+          <div class="solution-card__icon">
+            <i class="fas fa-compass"></i>
+          </div>
+          <h3 class="solution-card__title">L&D Consulting</h3>
+          <p class="solution-card__desc">Strategic advisory for Learning & Development, helping organizations design systems aligned with business outcomes.</p>
+          <a href="#" class="solution-card__link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="solutions__cta" data-animate>
+        <a href="#" class="btn btn--primary">View All Solutions <i class="fas fa-chevron-down"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CLIENTS ========== -->
+  <section class="clients section section--light">
+    <div class="container">
+      <div class="section__header section__header--center" data-animate>
+        <span class="section__tag">Trusted By Industry Leaders</span>
+        <h2 class="section__title">Organizations that <span class="text-gold">trust us.</span></h2>
+      </div>
+      <div class="clients__marquee" data-animate>
+        <div class="clients__track">
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+          <div class="client-logo">Client Logo</div>
+        </div>
+      </div>
+      <div class="clients__cta" data-animate>
+        <a href="#case-studies" class="btn btn--text">View Case Studies <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROBLEMS WE SOLVE ========== -->
+  <section class="problems section" id="problems">
+    <div class="container">
+      <div class="problems__grid">
+        <div class="problems__content" data-animate>
+          <span class="section__tag">Problems We Solve</span>
+          <h2 class="section__title">The challenges keeping<br>your teams from <span class="text-gold">peak performance.</span></h2>
+          <p class="problems__text">When learning doesn't translate into action, organizations feel the drag. We address the root causes that hold teams back.</p>
+          <a href="#solutions" class="btn btn--primary">View All Solutions <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="problems__list" data-animate>
+          <div class="problem-item">
+            <div class="problem-item__icon"><i class="fas fa-check"></i></div>
+            <div>
+              <h4>Leadership Inconsistency</h4>
+              <p>When leadership styles vary wildly, teams lose direction and trust erodes.</p>
+            </div>
+          </div>
+          <div class="problem-item">
+            <div class="problem-item__icon"><i class="fas fa-check"></i></div>
+            <div>
+              <h4>Training Not Leading to Action</h4>
+              <p>Programs that check boxes but don't change behaviors on the ground.</p>
+            </div>
+          </div>
+          <div class="problem-item">
+            <div class="problem-item__icon"><i class="fas fa-check"></i></div>
+            <div>
+              <h4>Frontline Execution Gaps</h4>
+              <p>Strategy looks great on paper but breaks down at the point of delivery.</p>
+            </div>
+          </div>
+          <div class="problem-item">
+            <div class="problem-item__icon"><i class="fas fa-check"></i></div>
+            <div>
+              <h4>Low Ownership & Engagement</h4>
+              <p>Teams going through motions without understanding the why behind their work.</p>
+            </div>
+          </div>
+          <div class="problem-item">
+            <div class="problem-item__icon"><i class="fas fa-check"></i></div>
+            <div>
+              <h4>Scaling People Capabilities</h4>
+              <p>Growth outpacing your team's readiness to handle new challenges.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS STRIP ========== -->
+  <section class="process">
+    <div class="container">
+      <div class="process__track" data-animate>
+        <div class="process__step">
+          <div class="process__icon"><i class="fas fa-search"></i></div>
+          <span>Research & Diagnose</span>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <div class="process__icon"><i class="fas fa-pen-nib"></i></div>
+          <span>Set Narratives</span>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <div class="process__icon"><i class="fas fa-drafting-compass"></i></div>
+          <span>Learning Design</span>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <div class="process__icon"><i class="fas fa-film"></i></div>
+          <span>Content Dev</span>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <div class="process__icon"><i class="fas fa-share-alt"></i></div>
+          <span>Distribution</span>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <div class="process__icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <span>Delivery</span>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <div class="process__icon"><i class="fas fa-chart-bar"></i></div>
+          <span>Monitoring</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== OUR APPROACH / CASE STUDIES ========== -->
+  <section class="approach section" id="approach">
+    <div class="container">
+      <div class="section__header section__header--center" data-animate>
+        <span class="section__tag">Our Approach</span>
+        <h2 class="section__title">Real stories. <span class="text-gold">Real results.</span></h2>
+        <p class="section__desc">We don't just deliver training. We craft learning journeys that change behaviors, build ownership, and deliver measurable business impact.</p>
+      </div>
+      <div class="approach__grid" data-animate>
+        <div class="case-card" id="case-studies">
+          <div class="case-card__content">
+            <span class="case-card__tag">Manufacturing</span>
+            <h3>Reduced Error Rates</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Transforming frontline accountability through story-driven training.</p>
+            <a href="#" class="case-card__link">Read case study <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="case-card">
+          <div class="case-card__content">
+            <span class="case-card__tag">BFSI</span>
+            <h3>Manager Development Program</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Building leadership capability across 500+ branch managers.</p>
+            <a href="#" class="case-card__link">Read case study <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="case-card">
+          <div class="case-card__content">
+            <span class="case-card__tag">Retail</span>
+            <h3>Sales Team Transformation</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Driving ownership and customer-first mindset across retail teams.</p>
+            <a href="#" class="case-card__link">Read case study <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="approach__cta" data-animate>
+        <a href="#" class="btn btn--primary">View All Case Studies <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY FOUNTHEAD ========== -->
+  <section class="why section section--dark" id="why-us">
+    <div class="container">
+      <div class="why__grid">
+        <div class="why__content" data-animate>
+          <span class="section__tag section__tag--light">Why FountHead?</span>
+          <h2 class="section__title section__title--light">What makes us<br><span class="text-gold">different.</span></h2>
+          <div class="why__points">
+            <div class="why__point">
+              <div class="why__check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Behavior-First Approach</h4>
+                <p>We design learning that changes how people act, not just what they know.</p>
+              </div>
+            </div>
+            <div class="why__point">
+              <div class="why__check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Systems, Not One-Offs</h4>
+                <p>We build sustainable learning ecosystems, not isolated workshops.</p>
+              </div>
+            </div>
+            <div class="why__point">
+              <div class="why__check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Frontline Expertise</h4>
+                <p>Two decades of deep experience in large-scale frontline transformation.</p>
+              </div>
+            </div>
+            <div class="why__point">
+              <div class="why__check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Proven Results</h4>
+                <p>Measurable outcomes across industries from manufacturing to BFSI to retail.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="why__visual" data-animate>
+          <div class="why__quote-card">
+            <i class="fas fa-quote-left"></i>
+            <p>Learning makes sense when it connects what we do to why we do it.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PARTNERS ========== -->
+  <section class="partners section">
+    <div class="container">
+      <div class="section__header section__header--center" data-animate>
+        <span class="section__tag">Our Partners</span>
+        <h2 class="section__title">Collaborating with the <span class="text-gold">best.</span></h2>
+      </div>
+      <div class="partners__grid" data-animate>
+        <div class="partner-card">
+          <div class="partner-card__logo">TEXMiN</div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+          <a href="#" class="partner-card__link">Visit website <i class="fas fa-external-link-alt"></i></a>
+        </div>
+        <div class="partner-card">
+          <div class="partner-card__logo">SCMS</div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+          <a href="#" class="partner-card__link">Visit website <i class="fas fa-external-link-alt"></i></a>
+        </div>
+        <div class="partner-card">
+          <div class="partner-card__logo">Mogi IO</div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+          <a href="#" class="partner-card__link">Visit website <i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA SECTION ========== -->
+  <section class="cta-section" id="contact">
+    <div class="cta-section__bg"></div>
+    <div class="container cta-section__inner" data-animate>
+      <h2>Let's build your people capabilities<br>and <span class="text-gold">drive growth.</span></h2>
+      <p>Ready to lead in your business? Let's start with a conversation.</p>
+      <a href="#" class="btn btn--cta">Ask for a Discovery Meeting <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">
+            <img src="images/logo_icon.png" alt="FountHead" width="32" height="32">
+            <span>Fount<strong>Head</strong></span>
+          </a>
+          <p class="footer__tagline">Infusing Learning with Meaning</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#approach">Our Approach</a></li>
+            <li><a href="#case-studies">Case Studies</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="#">Leadership Labs</a></li>
+            <li><a href="#">LIFT Training</a></li>
+            <li><a href="#">Online Video Platform</a></li>
+            <li><a href="#">L&D Consulting</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Insight</h4>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Resources</a></li>
+            <li><a href="#">Events</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4>Get in Touch</h4>
+          <p><i class="fas fa-envelope"></i> info@founthead.com</p>
+          <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+          <p><i class="fas fa-map-marker-alt"></i> 123 Business Ave, City</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 FountHead Business Training. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
